@@ -34,7 +34,7 @@ Bara administratören ser tillägget. Kunderna använder Plesks vanliga DNSSEC-s
 
 ## Installation
 
-Kopiera adressen till zip-filen i den [senaste versionen](https://github.com/{REPO}/releases/latest) och kör på Plesk-servern:
+Kopiera adressen till zip-filen i den [senaste versionen](https://github.com/weconnect-tobias/plesk-automatisk-dnssec/releases/latest) och kör på Plesk-servern:
 
 ```
 sudo plesk bin extension --install-url ADRESS
