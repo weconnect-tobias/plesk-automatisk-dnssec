@@ -1,0 +1,4 @@
+{
+ "beskrivning": "Plesk-tillägg som sköter DNSSEC för .se och .nu: signerar, publicerar CDS och stänger av i rätt ordning",
+ "amnesord": ["plesk", "plesk-extension", "dnssec", "cds", "dns", "bind9", "internetstiftelsen"]
+}
